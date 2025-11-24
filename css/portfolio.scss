@@ -1,5 +1,6 @@
-
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -38,7 +39,7 @@ body {
   transition: opacity 0.5s, transform 0.5s;
 }
 
-.item > p {
+.item>p {
   text-align: center;
 }
 
